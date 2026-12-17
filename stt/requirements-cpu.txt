@@ -1,0 +1,7 @@
+# Explicit CPU fallback; INT8 encoder/decoder, distinct from the BF16 default.
+sherpa-onnx==1.13.8
+sherpa-onnx-core==1.13.8
+numpy>=2,<3
+soundfile>=0.14,<0.15
+huggingface-hub>=0.36,<2
+gradio>=6.10,<7

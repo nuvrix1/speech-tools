@@ -1,0 +1,10 @@
+# Install in a separate environment: qwen-asr pins Transformers 4.57.6.
+torch==2.10.0
+transformers==5.18.0
+accelerate==1.12.0
+numpy>=2,<3
+soundfile>=0.14,<0.15
+librosa>=0.11,<2
+gradio>=6.10,<7
+faster-whisper==1.2.1
+ctranslate2==4.7.1

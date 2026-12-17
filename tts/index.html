@@ -1,0 +1,15 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Text to speech</title>
+<script defer src="/app.js"></script>
+<main>
+  <form method="post" autocomplete="off">
+    <p><label>Text<br><textarea name="text" rows="7" cols="36" maxlength="500" spellcheck="false" required></textarea></label></p>
+    <p><label>Language key <input name="language" value="Auto" required></label></p>
+    <button disabled>Generate speech</button>
+  </form>
+  <p role="alert" hidden></p>
+  <audio hidden controls></audio>
+  <a download="speech.wav" hidden>Download WAV</a>
+</main>
